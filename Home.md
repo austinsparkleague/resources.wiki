@@ -17,7 +17,7 @@ Welcome to the Austin Spark League class resources wiki!
 * Javascript Errors Explained: https://davidwalsh.name/fix-javascript-errors
 
 ## Fonts
-* (http://dafont.com)
+* http://dafont.com
 * [google fonts](https://www.google.com/fonts)
 
 ## Other helpful resources
