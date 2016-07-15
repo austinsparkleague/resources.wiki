@@ -1,1 +1,1 @@
-Welcome to the resources wiki!
+Welcome to the Austin Spark League class resources wiki!
