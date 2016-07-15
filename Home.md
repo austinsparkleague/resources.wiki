@@ -1,1 +1,31 @@
 Welcome to the Austin Spark League class resources wiki!
+
+# Resources
+
+* Intro to programming videos from Edwin: https://www.youtube.com/playlist?list=PLORey11UGMrxsmC2-96qwrv2WWQjDH4nM
+* Pebble Dev tutorial videos from Edwin: https://www.youtube.com/playlist?list=PLORey11UGMrxxTOL_-7OGwUF2F7Lo4gen 
+Stack Overflow (where we go to find answers to tough coding questions - or ask a question) Stack Overflow
+* [Pebble Developers](http://developer.getpebble.com/)
+* Fonts
+** (dafont.com) 
+** [google fonts](https://www.google.com/fonts)
+* Pebble resolution - 144 × 168 - watchfaces, 144 x 148 - apps w/ status bar
+* Pebble history https://en.wikipedia.org/wiki/Pebble_%28watch%29 
+* Pebble examples / github examples: http://mypebblefaces.com 
+* More pebble examples on github: https://github.com/pebble-examples/
+* Javascript Errors Explained: https://davidwalsh.name/fix-javascript-errors
+
+# Tools
+* Google Drive (file storage, collaboration)
+* CloudPebble (Pebble cloud IDE, where we write, test and deploy code to a Pebble) https://cloudpebble.net/ide/ 
+* Slack (team and classroom communication; alum network) https://slack.com/ 
+* Github (cloud code repository - integrates with CloudPebble) https://github.com/
+** ASL Github Repo https://github.com/austinsparkleague 
+* Graphics software
+** Paint.NET (Windows - free) Paint.NET - Free Software for Digital Photo Editing
+** GIMP (Win/OSX - free) GIMP - The GNU Image Manipulation Program
+** Pixlr (Web - free) https://pixlr.com/
+* Atkinson Dithering (for images to appear in “gray-scale” on Pebble Classic) #DITHERIT http://gazs.github.io/canvas-atkinson-dither/#
+* Balsamiq (rapid wireframing tool) https://balsamiq.com/
+* Popapp (mobile app prototypes from paper) https://popapp.in/ 
+* Invision (web & mobile prototyping, interactive mockups) InVision: Free Web & Mobile Prototyping (Web, iOS, Android …
