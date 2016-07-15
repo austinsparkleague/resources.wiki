@@ -5,7 +5,6 @@ Welcome to the Austin Spark League class resources wiki!
 ## Tutorials
 * Intro to programming videos from Edwin: https://www.youtube.com/playlist?list=PLORey11UGMrxsmC2-96qwrv2WWQjDH4nM
 * Pebble Dev tutorial videos from Edwin: https://www.youtube.com/playlist?list=PLORey11UGMrxxTOL_-7OGwUF2F7Lo4gen 
-Stack Overflow (where we go to find answers to tough coding questions - or ask a question) Stack Overflow
 
 ## Pebble resources
 * [Pebble Developers](http://developer.getpebble.com/)
@@ -21,6 +20,10 @@ Stack Overflow (where we go to find answers to tough coding questions - or ask a
 * (http://dafont.com)
 * [google fonts](https://www.google.com/fonts)
 
+## Other helpful resources
+
+* Stack Overflow (where we go to find answers to tough coding questions - or ask a question) http://stackoverflow.com
+
 # Tools
 
 ## Core tools
@@ -28,7 +31,7 @@ Stack Overflow (where we go to find answers to tough coding questions - or ask a
 * CloudPebble (Pebble cloud IDE, where we write, test and deploy code to a Pebble) https://cloudpebble.net/ide/ 
 * Slack (team and classroom communication; alum network) https://slack.com/ 
 * Github (cloud code repository - integrates with CloudPebble) https://github.com/
-* * ASL Github Repo https://github.com/austinsparkleague 
+* Spark League Github Repo https://github.com/austinsparkleague 
 
 ## Graphics
 * Paint.NET (Windows - free) Paint.NET - Free Software for Digital Photo Editing
