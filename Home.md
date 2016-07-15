@@ -8,7 +8,7 @@ Stack Overflow (where we go to find answers to tough coding questions - or ask a
 * [Pebble Developers](http://developer.getpebble.com/)
 
 Fonts:
-* (dafont.com) 
+* (http://dafont.com)
 * [google fonts](https://www.google.com/fonts)
 
 * Pebble resolution - 144 × 168 - watchfaces, 144 x 148 - apps w/ status bar
