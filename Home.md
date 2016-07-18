@@ -17,6 +17,9 @@ Welcome to the Austin Spark League class resources wiki!
 * [Backlight](https://github.com/austinsparkleague/Backlight-Example)
 * [Vibrations](https://github.com/austinsparkleague/Vibration-Example)
 * [Storing Data](https://github.com/austinsparkleague/Storage-Example)
+* [Voice Dictation](https://github.com/austinsparkleague/example_voice)
+* [Simple Graphics](https://github.com/austinsparkleague/example_graphics)
+* [Settings Page](https://github.com/austinsparkleague/example_settings)
 * [Drawing Custom Shapes](https://github.com/austinsparkleague/pebble-gpath-basic-shapes-example)
 * [More Examples!](https://github.com/pebble-examples/)
 
