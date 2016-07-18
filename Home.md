@@ -16,7 +16,7 @@ Welcome to the Austin Spark League class resources wiki!
 * [Backlight](https://github.com/austinsparkleague/Backlight-Example)
 * [Vibrations](https://github.com/austinsparkleague/Vibration-Example)
 * [Storing Data](https://github.com/austinsparkleague/Storage-Example)
-* More pebble examples on github: https://github.com/pebble-examples/
+* [More Examples!](https://github.com/pebble-examples/)
 
 #### API Examples
 * [Random Movie Quote](https://github.com/austinsparkleague/APIExampleOne)
