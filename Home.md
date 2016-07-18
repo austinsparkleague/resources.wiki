@@ -55,6 +55,7 @@ Welcome to the Austin Spark League class resources wiki!
 * CloudPebble (Pebble cloud IDE, where we write, test and deploy code to a Pebble) https://cloudpebble.net/ide/ 
 * Slack (team and classroom communication; alum network) https://slack.com/ 
 * Github (cloud code repository - integrates with CloudPebble) https://github.com/
+* Github Desktop https://desktop.github.com/ 
 * Spark League Github Repo https://github.com/austinsparkleague 
 
 ## Graphics
