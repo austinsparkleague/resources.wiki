@@ -11,13 +11,13 @@ Welcome to the Austin Spark League class resources wiki!
 * http://www.w3schools.in/c/ (control structures, functions, arrays and strings, pointers)
 
 ## Pebble Examples Just For SparkLeague
+* [Basic Watchface](https://github.com/austinsparkleague/pebble-ASL-Basic-Watchface-Template)
 * [Displaying Images](https://github.com/austinsparkleague/BitmapLayer-Example)
 * [Display Text](https://github.com/austinsparkleague/TextLayer)
 * [Backlight](https://github.com/austinsparkleague/Backlight-Example)
 * [Vibrations](https://github.com/austinsparkleague/Vibration-Example)
 * [Storing Data](https://github.com/austinsparkleague/Storage-Example)
 * [Drawing Custom Shapes](https://github.com/austinsparkleague/pebble-gpath-basic-shapes-example)
-* [Basic Watchface](https://github.com/austinsparkleague/pebble-ASL-Basic-Watchface-Template)
 * [More Examples!](https://github.com/pebble-examples/)
 
 #### API Examples
