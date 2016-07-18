@@ -10,6 +10,20 @@ Welcome to the Austin Spark League class resources wiki!
 * http://www.tutorialspoint.com/cprogramming/ (loops, pointers, arrays, functions)
 * http://www.w3schools.in/c/ (control structures, functions, arrays and strings, pointers)
 
+## Pebble Examples Just For SparkLeague
+* [Displaying Images](https://github.com/austinsparkleague/BitmapLayer-Example)
+* [Display Text](https://github.com/austinsparkleague/TextLayer)
+* [Backlight](https://github.com/austinsparkleague/Backlight-Example)
+* [Vibrations](https://github.com/austinsparkleague/Vibration-Example)
+* [Storing Data](https://github.com/austinsparkleague/Storage-Example)
+* More pebble examples on github: https://github.com/pebble-examples/
+
+#### API Examples
+* [Random Movie Quote](https://github.com/austinsparkleague/APIExampleOne)
+* [Weather Data](https://github.com/austinsparkleague/APIExampleTwo)
+* [Random Pokemon!](https://github.com/austinsparkleague/APIExampleThree)
+
+
 ## Pebble resources
 * [Pebble Developers](http://developer.getpebble.com/)
 * Pebble resolution - 144 × 168 - watchfaces, 144 x 148 - apps w/ status bar
