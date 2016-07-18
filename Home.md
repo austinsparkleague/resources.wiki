@@ -14,6 +14,7 @@ Welcome to the Austin Spark League class resources wiki!
 * [Basic Watchface](https://github.com/austinsparkleague/pebble-ASL-Basic-Watchface-Template)
 * [Displaying Images](https://github.com/austinsparkleague/BitmapLayer-Example)
 * [Display Text](https://github.com/austinsparkleague/TextLayer)
+* [Display Menus](https://github.com/austinsparkleague/SimpleMenuLayer_example)
 * [Backlight](https://github.com/austinsparkleague/Backlight-Example)
 * [Vibrations](https://github.com/austinsparkleague/Vibration-Example)
 * [Storing Data](https://github.com/austinsparkleague/Storage-Example)
