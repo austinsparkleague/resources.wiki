@@ -29,6 +29,9 @@ Welcome to the Austin Spark League class resources wiki!
 * [Weather Data](https://github.com/austinsparkleague/APIExampleTwo)
 * [Random Pokemon!](https://github.com/austinsparkleague/APIExampleThree)
 
+#### Sphero Pebble Example
+* [Sphero!] (https://github.com/austinsparkleague/PebbleSphero)
+
 
 ## Pebble resources
 * [Pebble Developers](http://developer.getpebble.com/)
